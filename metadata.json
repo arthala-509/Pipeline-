@@ -1,0 +1,5 @@
+{
+  "name": "CI/CD Pipeline Optimizer",
+  "description": "Analyze CI/CD pipeline logs and suggest optimizations using AI.",
+  "requestFramePermissions": []
+}

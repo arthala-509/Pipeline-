@@ -1,11 +1,36 @@
-<div align="center">
+# CI/CD Pipeline Optimizer
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+An AI-powered tool to analyze CI/CD pipeline logs and suggest optimizations.
 
-  <h1>Built with AI Studio</h2>
+## Features
+- **AI Log Analysis**: Uses Gemini AI to identify bottlenecks and suggest improvements.
+- **Interactive Dashboard**: Visualize stage durations and resource usage.
+- **Actionable Insights**: Get specific recommendations to speed up your builds.
+- **Modern UI**: Clean, dark-themed responsive design.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Tech Stack
+- **Frontend**: React, Tailwind CSS, Recharts, Framer Motion.
+- **Backend**: Node.js, Express.
+- **AI**: Google Gemini API.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Running Locally
 
-</div>
+1. **Clone the repository** (or download the files).
+2. **Install dependencies**:
+   ```bash
+   npm install
+   ```
+3. **Set up environment variables**:
+   Create a `.env` file in the root directory and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_api_key_here
+   ```
+4. **Start the development server**:
+   ```bash
+   npm run dev
+   ```
+5. **Open your browser**:
+   Navigate to `http://localhost:3000`.
+
+## How it Works
+The application takes CI/CD logs as input. It sends these logs to the Gemini AI model with a specific prompt to extract structured data about pipeline performance. The results are then visualized using Recharts and displayed in an easy-to-read dashboard.
